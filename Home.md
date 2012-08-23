@@ -1,3 +1,3 @@
-Welcome to the StackExchange.Exceptional wiki!
+Wiki contents:
 
 * [Initial Setup](https://github.com/NickCraver/StackExchange.Exceptional/wiki/Setup)
