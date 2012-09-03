@@ -4,7 +4,7 @@ Web.Config example pieces for an IIS 7.5 deployment:
 
     <configuration>
       <configSections>
-        <section name="Exceptional" type="StackExchange.Exceptional.Settings"/>
+        <section name="Exceptional" type="StackExchange.Exceptional.Settings, StackExchange.Exceptional"/>
       </configSections>
       <Exceptional applicationName="Core">
         <IgnoreErrors>
