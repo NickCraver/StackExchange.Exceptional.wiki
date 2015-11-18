@@ -37,7 +37,7 @@ Web.Config example pieces for an IIS 7.5 deployment:
 </configuration>
 ```
 
-This is all optional, you can setup completely via code as well.  Examples:
+This is all optional (except `StackExchange.Exceptional.ExceptionalModule` if you want to capture unhandled MVC exceptions automatically), you can setup completely via code as well.  Examples:
 
 ```C#
 StackExchange.Exceptional.ErrorStore.Setup("My Application", new SQLErrorStore(_connectionString));
