@@ -4,7 +4,7 @@ Install the nuget package via:
 Install-Package StackExchange.Exceptional
 ```
 
-**If setting up a web application, I encourage you to [check out the MVC sample project](https://github.com/NickCraver/StackExchange.Exceptional/tree/master/Samples.MVC4), it has all of the below in a proper context.**
+**If setting up a web application, I encourage you to [check out the MVC sample project](https://github.com/NickCraver/StackExchange.Exceptional/tree/master/samples/Samples.MVC5), it has all of the below in a proper context.**
 
 Web.Config example pieces for an IIS 7.5 deployment:
 
